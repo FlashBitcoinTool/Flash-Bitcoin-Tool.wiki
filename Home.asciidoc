@@ -36,7 +36,7 @@ We believe in documenting everything thoroughly. Here’s where you’ll find de
 We welcome contributions from the community! If you want to contribute to Flash-Bitcoin-Tool, follow our guidelines in the [Contributing](contributing) section to get started.
 
 ## Stay Connected
-- **Telegram Channel:** [@FlashBitcoinTool](https://t.me/FlashBitcoinTool)
+- **Telegram Channel:** [@FlashBitcoinTool](https://t.me/ScriptersShop)
 - **GitHub Repository:** [Flash-Bitcoin-Tool GitHub](https://github.com/FlashBitcoinTool/flashbitcointool.github.io)
 
 ## License
