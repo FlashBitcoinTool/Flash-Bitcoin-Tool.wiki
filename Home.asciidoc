@@ -1,0 +1,43 @@
+# Welcome to the Flash-Bitcoin-Tool Wiki!
+
+Welcome to the official wiki for **Flash-Bitcoin-Tool**! Here, you’ll find comprehensive documentation, guides, and resources to help you get started, contribute, and make the most of our project. Whether you’re a developer, user, or just curious, we’ve got something for you.
+
+## Project Overview
+Flash-Bitcoin-Tool is a tool designed to enable users to simulate Bitcoin transactions and explore its ecosystem in a controlled, secure environment. This tool is perfect for anyone wanting to learn more about Bitcoin, test out transactions, or experiment without real-world risks.
+
+## Roadmap
+Stay updated with our project's progress. Here’s where you can find the current and upcoming features that are being worked on.
+
+### Current Status:
+- **Simulation Engine:** Ongoing improvements and optimization.
+- **Transaction Simulator:** Testing and stability fixes.
+- **User Interface:** Design updates and feedback implementation.
+
+### Upcoming Features:
+- **Mobile Version:** We are working on making Flash-Bitcoin-Tool available for mobile users.
+- **New Transaction Types:** Additional transaction models will be introduced.
+- **Advanced Analytics:** More detailed reporting on transactions and simulations.
+
+## Getting Started
+Check out the **Getting Started** guide to help you set up Flash-Bitcoin-Tool on your system and start simulating Bitcoin transactions right away.
+
+- [Installation Instructions](installation)
+- [Basic Usage](usage)
+- [How to Contribute](contributing)
+
+## Documentation
+We believe in documenting everything thoroughly. Here’s where you’ll find detailed explanations, advanced features, and troubleshooting tips.
+
+- [FAQ](faq)
+- [API Documentation](api)
+- [Troubleshooting](troubleshooting)
+
+## Contributing
+We welcome contributions from the community! If you want to contribute to Flash-Bitcoin-Tool, follow our guidelines in the [Contributing](contributing) section to get started.
+
+## Stay Connected
+- **Telegram Channel:** [@FlashBitcoinTool](https://t.me/FlashBitcoinTool)
+- **GitHub Repository:** [Flash-Bitcoin-Tool GitHub](https://github.com/FlashBitcoinTool/flashbitcointool.github.io)
+
+## License
+Flash-Bitcoin-Tool is open-source software released under the [MIT License](LICENSE).
